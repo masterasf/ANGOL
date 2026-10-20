@@ -431,6 +431,111 @@ const VOCAB_SETS = {
     ["walking frame","balkonik do chodzenia"],
     ["white cane","biała laska"]
   ]
+},
+
+"angielski-rozdzial-3-wszystko": {
+  id:"angielski-rozdzial-3-wszystko", title:"Rozdział 3 — wszystko", emoji:"🏅",
+  description:"Wszystkie słówka z rozdziału 3 (3.17–3.23) w jednym zestawie", color:"#f43f5e", aggregate:true,
+  words:[
+    ["addictive","uzależniający"],
+    ["beneficial","korzystny"],
+    ["challenging","wymagający"],
+    ["complicated","skomplikowany"],
+    ["couch potato","kanapowiec, leń"],
+    ["enthusiastic","entuzjastyczny"],
+    ["fit in with your daily routine","nie kolidować z codziennymi obowiązkami"],
+    ["flexible","elastyczny"],
+    ["have a positive impact on","mieć pozytywny wpływ na"],
+    ["increase your heart rate","spowodować przyspieszenie tętna"],
+    ["job done","gotowe"],
+    ["keep at something","nie przestawać"],
+    ["let off steam","wyładować się"],
+    ["maintain your physical health","zachować zdrowie fizyczne"],
+    ["make someone aware of","uświadomić kogoś"],
+    ["stiff","zesztywniały"],
+    ["stretch your muscles","rozciągać mięśnie"],
+    ["take up a lot of time","zajmować dużo czasu"],
+    ["That's it?","Tylko tyle?"],
+    ["thrilled","podekscytowany"],
+    ["Too much information!","Nie chcę o tym słuchać!"],
+    ["work up a sweat","spocić się"],
+    ["dispute","spór"],
+    ["originate","pochodzić, skądś"],
+    ["recreation","rekreacja"],
+    ["survival","przetrwanie"],
+    ["tribe","plemię"],
+    ["warfare","działania wojenne"],
+    ["accept the consequences of","zaakceptować konsekwencje czegoś"],
+    ["adapt to","przystosowywać się"],
+    ["be willing to","być chętnym coś zrobić"],
+    ["collaboration","współpraca"],
+    ["commitment","zaangażowanie, zobowiązanie"],
+    ["contribute to","przyczynić się do czegoś"],
+    ["cope under pressure","działać dobrze pod presją"],
+    ["demand","wymaganie"],
+    ["demonstrate","wykazywać, okazywać"],
+    ["failure","porażka"],
+    ["leadership","przywództwo"],
+    ["organisational skills","umiejętności organizacyjne"],
+    ["self-confidence","pewność siebie"],
+    ["take responsibility for","brać odpowiedzialność za"],
+    ["teamwork","praca zespołowa"],
+    ["excel","radzić sobie znakomicie"],
+    ["fulfil your potential","wykorzystać swój potencjał"],
+    ["overcome obstacles","pokonać przeszkody"],
+    ["psychological barrier","bariera psychologiczna"],
+    ["specialise in","specjalizować się w"],
+    ["challenge","kwestionować"],
+    ["conflict","konflikt"],
+    ["get emotional about","reagować na coś emocjonalnie"],
+    ["hesitate","wahać się"],
+    ["make a fuss","zrobić z czegoś aferę"],
+    ["overreact","przesadnie reagować"],
+    ["propose","proponować"],
+    ["take it personally","brać coś do siebie"],
+    ["arena","hala widowiskowo-sportowa"],
+    ["barbell","sztanga"],
+    ["bench press","ławka do wyciskania sztangi"],
+    ["clay court","kort ceglany"],
+    ["commentary box","budka komentatorska"],
+    ["doggy bag","torebka na resztki jedzenia"],
+    ["doubles","debel"],
+    ["gold-medallist","złoty medalista"],
+    ["golf course","pole golfowe"],
+    ["half-court","linia środka boiska"],
+    ["hoop","obręcz/kosz w koszykówce"],
+    ["nursery slope","ośla łączka"],
+    ["piste","trasa/ostrada"],
+    ["relay","sztafeta"],
+    ["rowing machine","ergometr wioślarski"],
+    ["runner-up","drugi w klasyfikacji, wicemistrz"],
+    ["self-service","samoobsługa"],
+    ["service charge","opłata za obsługę"],
+    ["side order","dodatek do dania głównego"],
+    ["skipping rope","skakanka"],
+    ["speciality","specjalność"],
+    ["to go","na wynos"],
+    ["blind","niewidomy"],
+    ["bribery of sports officials","przekupywanie działaczy sportowych"],
+    ["concussion","wstrząs mózgu"],
+    ["corruption","korupcja"],
+    ["crutches","kule do chodzenia"],
+    ["deaf","niesłyszący"],
+    ["doping scandals","skandale dopingowe"],
+    ["guide dog","pies przewodnik"],
+    ["hard of hearing","słabosłyszący"],
+    ["hearing aid","aparat słuchowy"],
+    ["match-fixing","ustawianie wyników meczów"],
+    ["paralysed","sparaliżowany"],
+    ["partially-sighted","niedowidzący"],
+    ["ramp","podjazd"],
+    ["salary cap","ustalony limit wysokości zarobków"],
+    ["sign language","język migowy"],
+    ["strategic fouling","faul taktyczny"],
+    ["technology doping","doping technologiczny (stosowanie niedozwolonego sprzętu)"],
+    ["walking frame","balkonik do chodzenia"],
+    ["white cane","biała laska"]
+  ]
 }
 
 };
@@ -451,7 +556,8 @@ const SET_ORDER = [
   "angielski-rising-phoenix",
   "angielski-reakcje",
   "angielski-sprzet-obiekty",
-  "angielski-problemy-sportu"
+  "angielski-problemy-sportu",
+  "angielski-rozdzial-3-wszystko"
 ];
 
 function setTheme(t) {
@@ -465,7 +571,7 @@ try { setTheme(localStorage.getItem('ll-theme')||''); } catch(e){ setTheme(''); 
 
 function renderGrid() {
   const grid = document.getElementById('sets-grid');
-  const total = Object.values(VOCAB_SETS).reduce((a,s)=>a+s.words.length,0);
+  const total = Object.values(VOCAB_SETS).filter(s=>!s.aggregate).reduce((a,s)=>a+s.words.length,0);
 
   const allCard = document.createElement('a');
   allCard.className = 'set-card all-sets';
