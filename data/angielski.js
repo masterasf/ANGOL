@@ -1,11 +1,11 @@
 window.VOCAB_SETS = window.VOCAB_SETS || {};
 
-window.VOCAB_SETS["angielski-rozdzial-4-wszystko"] = {
-  id: "angielski-rozdzial-4-wszystko",
-  title: "Rozdział 4 — wszystko",
+window.VOCAB_SETS["angielski-4-17"] = {
+  id: "angielski-4-17",
+  title: "4.17 Alternative living spaces",
   emoji: "🏠",
-  description: "Wszystkie słówka z rozdziału 4 (4.17–4.23) w jednym zestawie",
-  color: "#f43f5e",
+  description: "Życie w nietypowych przestrzeniach",
+  color: "#ff6b6b",
   words: [
     ["a trade-off","kompromis"],
     ["affordable","w przystępnej cenie"],
@@ -28,13 +28,33 @@ window.VOCAB_SETS["angielski-rozdzial-4-wszystko"] = {
     ["storage","miejsce do przechowywania"],
     ["urban","miejski"],
     ["well equipped","dobrze wyposażony"],
-    ["work surface","blat"],
+    ["work surface","blat"]
+  ]
+};
+
+window.VOCAB_SETS["angielski-4-18"] = {
+  id: "angielski-4-18",
+  title: "4.18 The future of city centres",
+  emoji: "🏙️",
+  description: "Przyszłość centrów miast i praca",
+  color: "#ffd93d",
+  words: [
     ["go out of business","upaść (o firmie)"],
     ["home office","gabinet do pracy w domu"],
     ["part-time job","praca w niepełnym wymiarze godzin"],
     ["self-employed","samozatrudniony"],
     ["work remotely","pracować zdalnie"],
-    ["workplace","miejsce pracy"],
+    ["workplace","miejsce pracy"]
+  ]
+};
+
+window.VOCAB_SETS["angielski-4-19"] = {
+  id: "angielski-4-19",
+  title: "4.19 Nomads",
+  emoji: "🏕️",
+  description: "Nomadzi i style życia",
+  color: "#6bcb77",
+  words: [
     ["appeal to","podobać się"],
     ["assistance","pomoc"],
     ["communal","wspólny"],
@@ -50,7 +70,17 @@ window.VOCAB_SETS["angielski-rozdzial-4-wszystko"] = {
     ["shelter","schronienie"],
     ["support network","sieć wsparcia"],
     ["temporary","tymczasowy"],
-    ["wander","włóczyć się"],
+    ["wander","włóczyć się"]
+  ]
+};
+
+window.VOCAB_SETS["angielski-4-20"] = {
+  id: "angielski-4-20",
+  title: "4.20 A short history of migration",
+  emoji: "🌊",
+  description: "Historia migracji i zmiany klimatu",
+  color: "#4d96ff",
+  words: [
     ["drought","susza"],
     ["extreme weather event","ekstremalne zjawisko pogodowe"],
     ["flooding","zalanie"],
@@ -58,7 +88,17 @@ window.VOCAB_SETS["angielski-rozdzial-4-wszystko"] = {
     ["habitable","nadający się do zamieszkania"],
     ["pressure on resources","presja dotycząca zasobów"],
     ["rising sea level","wzrost poziomu morza"],
-    ["uninhabitable","nienadający się do zamieszkania"],
+    ["uninhabitable","nienadający się do zamieszkania"]
+  ]
+};
+
+window.VOCAB_SETS["angielski-4-21"] = {
+  id: "angielski-4-21",
+  title: "4.21 Identifying and analysing trends",
+  emoji: "📈",
+  description: "Opisywanie trendów",
+  color: "#c084fc",
+  words: [
     ["a downturn","załamanie"],
     ["an upward trend","tendencja wzrostowa"],
     ["decrease","zmniejszać się"],
@@ -74,7 +114,17 @@ window.VOCAB_SETS["angielski-rozdzial-4-wszystko"] = {
     ["slight","lekki (niewielki)"],
     ["slightly","lekko, nieco"],
     ["steadily","stabilnie, systematycznie"],
-    ["steady","stabilny"],
+    ["steady","stabilny"]
+  ]
+};
+
+window.VOCAB_SETS["angielski-4-22"] = {
+  id: "angielski-4-22",
+  title: "4.22 Purchasing and selling a flat; Moving; Landscape; Climate",
+  emoji: "🗺️",
+  description: "Kupno i sprzedaż mieszkania, przeprowadzka, krajobraz, klimat",
+  color: "#ff8c42",
+  words: [
     ["altitude","wysokość (nad poziomem morza)"],
     ["council flat","mieszkanie komunalne"],
     ["current (przymiotnik)","aktualny, obecny"],
@@ -95,7 +145,17 @@ window.VOCAB_SETS["angielski-rozdzial-4-wszystko"] = {
     ["strait","cieśnina"],
     ["terminate a lease","rozwiązać umowę najmu"],
     ["upland","wyżyna"],
-    ["vacate a property","opuścić lokal"],
+    ["vacate a property","opuścić lokal"]
+  ]
+};
+
+window.VOCAB_SETS["angielski-4-23"] = {
+  id: "angielski-4-23",
+  title: "4.23 Jobs and duties; Places of work; Looking for and choosing a job",
+  emoji: "💼",
+  description: "Zawody, miejsca pracy i szukanie pracy",
+  color: "#14b8a6",
+  words: [
     ["assembly line","linia montażowa"],
     ["boardroom","sala narad"],
     ["call centre","centrum obsługi telefonicznej"],
